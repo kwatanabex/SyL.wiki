@@ -1,3 +1,4 @@
+```
 <?php
 require_once '../SyL/framework/Lib/Rss/SyL_RssClient.php';
 
@@ -22,3 +23,4 @@ foreach ($channel->getItems() as $item) {
     echo 'link: ' . $item->getLink() . "\n";
     echo $item->getDescription() . "\n";
 }
+```
