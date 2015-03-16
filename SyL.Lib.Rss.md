@@ -1,6 +1,6 @@
 ```
 <?php
-require_once '../SyL/framework/Lib/Rss/SyL_RssClient.php';
+require_once 'SyL/framework/Lib/Rss/SyL_RssClient.php';
 
 date_default_timezone_set('Asia/Tokyo');
 
